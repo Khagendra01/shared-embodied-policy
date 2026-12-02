@@ -1,0 +1,437 @@
+{
+  "objective": "Complete remaining shared embodied policy research plan with verified experiments",
+  "execution": "Modal for simulation and model work; lightweight local editing/tests; lower-cost agents for bounded coding",
+  "completed": [
+    "primary-source reuse audit",
+    "pinned cloud source/model cache",
+    "six-episode pretrained baseline",
+    "eight-episode oracle checkpoint recovery pilot",
+    "artifact audit",
+    "four-step shared training runtime debug",
+    "saved-head reload and role-specific inference audit",
+    "instrumented shared-core gradients in all 32 language blocks",
+    "corrected 60-scene rendered data with 64 unique target displacements and image/hash audits",
+    "kitchen oracle clean 189 steps; physical slip recovery 257; occluded checkpoint 191",
+    "nine successful kitchen oracle episodes across all three layouts and conditions",
+    "cup dataset: 283 expert chunks, 96 supervisor examples, physical-bound normalization and raw actions",
+    "independent-transition 100-step three-arm pilot: all 50% QA; no demonstrated numerical competence",
+    "pretrained two-camera custom worker development baseline: 0/1 released placements at 500 total steps",
+    "cup dataset cloud audit: 2264 action round-trips, all four supervisor classes, 600 PNG headers",
+    "100-step actual-cup joint training: heldout worker loss 0.278 to 0.185; supervisor loss 26.76 to 1.08",
+    "100-step custom checkpoint reload: exact saved heads and finite adapter",
+    "100-step trained worker physical check: 0/1 train and 0/1 dev placements",
+    "corrected active-control collection: all nine oracle episodes pass; 248 worker chunks with reset settling excluded",
+    "300-step active-control repair: learned worker 1/1 train released placement at158 total physical steps; 0/1 dev",
+    "200-step numeric goal readout pretraining: heldout RMSE12.1cm, QA50%; competence gate not met",
+    "stable learned train-layout placement after20 physical settling steps (A10):178 total steps, open gripper and contact-free",
+    "two-sided collection:18/18 oracle episodes pass;158 worker training chunks from two layouts",
+    "200-step joint stage retained stable learned placement:201 physical steps; train checkpoint offline blocking6/6",
+    "nine-episode joint checkpoint deployment pilot: worker3/3, oracle3/3, learned0/3 due blocking",
+    "two-sided dataset audit:757 records,1448 PNG headers,4272 exact action round-trips",
+    "checkpoint trace artifact audit:1203 checks, no failures",
+    "supervisor replay:4 actual-worker-state examples, matching initial proprio hashes and terminal predicates",
+    "two-sided joint500: dev worker loss0.140 to0.114; supervisor loss1.82 to0.64; physical matrix failed all3 cases",
+    "explicit camera-framing diagnostic: original zero-yaw inputs match across variants; orbital view preserves visible dev tray",
+    "two-sided joint500 physical matrix: train legacy 0/1, dev legacy 0/1, dev orbit 0/1 at 500 steps; supervisor train replay-source accuracy 1/4",
+    "latest 500-step checkpoint /results/shared-train-12759165bfd9 regressed physical performance versus successful /results/shared-train-9526123244e6 despite lower loss",
+    "100-step replay calibration saved at /results/shared-train-4c70265bf939: dev supervisor loss1.821 to1.364, worker0.1404 to0.1441; test-named development ACCEPT0/7, all predicted VERIFY",
+    "100-step calibration physicalpilot:0/9; all3slipinterventions invalid; artifactaudit4257checks with3failures, excludedfromrecoveryclaims",
+    "Known successful952checkpoint rechecked on currentA10:stableplacement201steps",
+    "Frozen supervisor probe fitted without changing worker/core bytes; identical worker output, reloadpassed; train replay4/4, devblocking12/12, test-nameddevelopment ACCEPT0/7 remains",
+    "Frozen probe reset0 matrix all9successes,1533artifactchecks passed; learned worker and oracle all3/3, no efficacygain",
+    "Frozen probe reset2 matrix all9successes,1928artifactchecks passed; newreset actorhashdifferent, no efficacygain",
+    "MatchedlowerLR100stage saved92dd13ead056: devworkerloss.1404to.1263, supervisor1.821to1.595; physicalpending",
+    "Classical inverse homography baseline failedsomecalibrations; affinev2 actor-only baseline testRMSE2.87mm80/80within2cm; devRMSE23.35mm36/80within2cm, unresolved",
+    "Low-LR100 matrix0/3: traincandidate too late for20step terminalwithin500, devlegacy/orbit failed; no promotion",
+    "Scripted actor-only wristvisual verifier3/3 on reset2, sameworkerweights, validphysicalslip",
+    "Combinedfourarm reset2 matchedcomparison2565artifactchecks passed all12episodes successful",
+    "Explicitactorhistorycollection18/18oracle,757records,4image views+8pastcommands",
+    "Unadaptedfourimagehistory worker0/1train within500, adaptationrequired",
+    "Consistentpixelcalibration affinebaseline240/240inverse transitions within2cm; percoordRMSE2.60mm discovery2.34mm dev3.04mm test",
+    "consistent-pixel Frame-transfer V3 inverse baseline: /results/calibrated-inverse-dfdfe78264de; 240/240 transitions within 2 cm, RMSE 2.60 mm discovery, 2.34 mm dev, 3.04 mm test, 80/80 per split, no missing rows",
+    "four-image actor-history collection: 757 records, 18/18 oracle episodes, orbit_external_v2, history_steps=8; audit passed 1838 PNG headers, 4272 action round-trips, 727 history rows, 5672 past commands, and 1448 distinct history images with causal metadata",
+    "unadapted four-image-history worker on known joint checkpoint: 0/1 train within 500 steps; history requires adaptation",
+    "unified current-observation probe: all 4 training replay examples correct, dev REVISE 0/2; core bytes unchanged and joint motor output exact",
+    "history-aware runtime forward, shared-training path, and audit implemented; pinned bidirectional OFT worker does not support private KV caching, so use explicit bounded observation history",
+    "four-step actor-history joint runtime profile completed: four updates in 11.24s on A100 40 GB, peak 19,477,487,104 bytes, all roles received gradients across all 32 language blocks; runtime check only",
+    "unified current-observation probe reset2: 3/3 physical successes and all five decision labels correct at runtime; unchanged core bytes and exact joint motor outputs; corrected combined audit 3243 checks, 15/15 successes; v1 false-positive checker report preserved, canonical executor-state requirement fixed",
+    "actor-history private KV caching incompatible with pinned bidirectional OFT worker; explicit bounded history window implemented",
+    "Frame-transfer V3 intact inverse-dynamics pilot, seed 7: 500 steps, 80 test examples, QA 0.500 to 0.475; discovery RMSE 49.53 to 36.68 mm, test RMSE 48.24 to 38.07 mm; unrelated arithmetic format accuracy 0.5 to 0.5; 619.674s, peak CUDA 17,772,078,592 bytes; no language-to-action transfer evaluated",
+    "History200joint /results/shared-train-6cd3198aa226 completed: allroles32/32blockgradients; workerdevloss.1827to.1218, supervisordev1.903to1.245, retention7.526to6.575",
+    "History200physicalmatrix: trainstable1/1 at411totalsteps, dev0/1at500; notfinalgeneralization",
+    "V4camera/pixelmetadata840records prepared at /data/rendered-frames-calibrated-e68697a9fcb9/records.jsonl; originalV3images/labelsunchanged",
+    "History200 recovery pilot: clean and ambiguous successes, valid slip failure with worker and oracle; audit2383checks passes, fullcomparison gated",
+    "Semantic causal-attention diagnostic completed: worker outputs restored exactly; no reliable arithmetic/language readout recovery",
+    "Qwen3VL2B pinned Apache2 frozen foundation evaluated on Modal: parsed full-response text arithmetic16/16; physicalQA and context-image arithmetic8/16, including blankcontrol; no transfer claim",
+    "History replay manifest alias compatibility fixed, regression tests pass",
+    "History-aware on-policy replay audited:760records,1850PNGheaders,4272roundtrips,730causalhistoryrows; source slip failure faithfully replayed, not recovery competence",
+    "Qwen512budgetcontrols: text, minimalimages and contexttext each16/16 arithmetic; contextimages8/16allB, realandblackequal; alloutputsparsed, no motor/transferqualification",
+    "Teacher continuation implemented and physically tested at actualpostslip state: all3regrasp attemptsfailed,375teacheractions,472totalsteps; no trainingrecords admitted",
+    "History motor-only100 repair rejected after0/6physicalsuccesses despitevalidslips; allworker/oracle clean/slip/ambiguous trials hit500cap; originalsuccessfulworkerretained",
+    "Rejected historyworker-only100 physicalaudit passed2842checks across6episodes; all0/6efficacy failuresvalid, nottraceerrors",
+    "Privilegedposition-onlycorrectionteacher qualifies at actualhistoryworkerfault97: stable releasedplacement254totalsteps, all20terminalstates pass, no reset/newfault/teleport",
+    "Durable client-independent Modal submissions and fresh-client result retrieval verified.",
+    "Periodic atomic resumable training checkpoints include model/heads/optimizer/RNG/sampler/source bindings; tiny CUDA continuation fixture passed.",
+    "Interrupted150-update stage rerun completed; all six checkpoints saved. Predeclared train-fit gate failed, so no additional physical rollout.",
+    "Reasoned native-word frozen4B diagnostic completed: text and image-context arithmetic16/16 each, physicalQA unqualified with truncation;64 saved row pairs recovered identically without new scoring."
+  ],
+  "in_progress": [],
+  "not_yet_verified": [
+    "competent jointly trained supervisor/worker",
+    "matched five-arm systems comparison",
+    "repeated-seed directional transfer contrasts",
+    "held-out causal feature interventions",
+    "history-conditioned worker and supervisor competence on unseen states"
+  ],
+  "conditional": {
+    "latent_communication": "Only after private-message usefulness",
+    "adaptive_depth": "Only after dense competence and measured latency",
+    "deployment_RL": "Only after replay comparisons establish need"
+  },
+  "runtime_debug_report": "artifacts/research-train-4-seed7.json",
+  "runtime_debug_cloud_checkpoint": "/results/shared-train-f0613ffd3d5a",
+  "runtime_debug_records": "/data/runtime-debug-baseline/records.jsonl",
+  "limitations": "Frozen feature probe is a separate decoder with unchanged sharedcore;6/6 learned successes across2training-layout resets match worker-only, not fivearm or generalization/weightsharingbenefit. Token-based verifier and directional transfer remain unqualified.",
+  "rendered_data_cloud_path": "/data/rendered-frames-8b97fb889ecf/records.jsonl",
+  "transfer_pilot_cloud_path": "/results/transfer-da5ddb992f3c",
+  "cup_records": "/data/cup-b9394eba7057/records.jsonl",
+  "transfer_report": "artifacts/transfer-independent-pilot-summary.json",
+  "cloud_audit": "artifacts/research-audit-data-4-seed7.json",
+  "local_contract_tests": 215,
+  "cup_trained_checkpoint": "/results/shared-train-9248bd72b64a",
+  "cup_training_seed_notice": "Initial pilot fixed Python sampling seed; explicit torch/numpy initialization seeds added for subsequent repeated-seed runs.",
+  "current_training_jobs": {
+    "goal_conditioned_repair_50": {
+      "app_id": "ap-snoYGW4ZoZIP3qYujKOPtz",
+      "artifact_path": "/results/shared-train-4be82280600c",
+      "output": "artifacts/cup-history-goal-conditioned-repair-50-training.json",
+      "protocol": "configs/goal_conditioned_worker_pilot.json",
+      "status": "completed50updates;devworkerl1.121768to.122676; nowphysical9casequalification"
+    },
+    "goal_conditioned_fit_150": {
+      "output": "artifacts/cup-history-goal-conditioned-fit-150-training.json",
+      "protocol": "configs/goal_conditioned_fit_continuation.json",
+      "status": "Interrupted: CLI observed updates through120/150, then expired JWT. Volume inspected: no final adapter/action checkpoint or report; only starting heads/normalization/provenance/source. Do not treat as completed or resume from this directory.",
+      "app_id": "ap-gR2LQ2LlCe3sOG5IpuHU7b",
+      "artifact_path": "/results/shared-train-7012ad6f607b"
+    },
+    "goal_conditioned_durable_150": {
+      "app_id": "ap-Mz4raBe1QDKrGD0MNyooSX",
+      "call_id": "fc-01M8TCJX1FMBYKZP6Q79X67ETB",
+      "artifact_path": "/results/shared-train-fdd9c5abfbdc",
+      "output": "artifacts/cup-history-goal-conditioned-durable-150-training.json",
+      "submission": "artifacts/cup-history-goal-conditioned-durable-150-training.submission.json",
+      "status": "Completed150 updates with all six resumable checkpoints. Heldout worker .122676 to .123741; subsequent training-fit gate failed; checkpoint not promoted.",
+      "latest_verified_resume_checkpoint": "/results/shared-train-fdd9c5abfbdc/resume/step-000150"
+    }
+  },
+  "cup_active_worker_checkpoint": "/results/shared-train-1bf1bafed159",
+  "cup_worker_generalization": "train1/1, dev0/1; one development episode per layout, not final",
+  "cup_joint_checkpoint": "/results/shared-train-9526123244e6",
+  "cup_two_sided_records": "/data/cup-2b2b725e3ec0/records.jsonl",
+  "checkpoint_pilot_report": "artifacts/cup-joint-checkpoint-nine-episode-pilot.json",
+  "checkpoint_pilot_cloud_path": "/results/cup-checkpoints-c16af8d2e856",
+  "on_policy_records": "/data/cup-replay-837ca3ac1365/records.jsonl",
+  "checkpoint_artifact_audit": "artifacts/cup-joint-checkpoint-artifact-audit.json",
+  "cup_two_sided_joint_checkpoint": "/results/shared-train-12759165bfd9",
+  "cup_two_sided_joint_matrix_report": "artifacts/cup-two-sided-joint-500-worker-matrix.json",
+  "on_policy_calibration_report": "artifacts/cup-on-policy-calibration-100-training.json",
+  "on_policy_calibration_source_checkpoint": "/results/shared-train-9526123244e6",
+  "on_policy_calibration_records": "/data/cup-replay-837ca3ac1365/records.jsonl",
+  "on_policy_calibration_config": {
+    "steps": 100,
+    "worker_loss_weight": 1,
+    "supervisor_loss_weight": 0.002,
+    "retention_loss_weight": 5e-05,
+    "seed": 7,
+    "status": "completed; rejected after physical regression"
+  },
+  "on_policy_calibration_cloud_checkpoint": "/results/shared-train-4c70265bf939",
+  "on_policy_calibration_app_id": "ap-JPbLbjGnAbb97dSkt1Qsns",
+  "next_actions": [
+    "Audit first post-slip example observation/target alignment and sampling coverage before changing training settings. The trained worker still predicts down/closed commands against up/open expert targets.",
+    "Keep recovery competence gate closed until the failed early recovery commands are learned and a valid physical pilot passes.",
+    "After competence, resume the matched supervisor/worker and directional-transfer studies in the original protocol."
+  ],
+  "current_evaluation_jobs": {
+    "qwen_prompt_controls": {
+      "app_id": "ap-TvTHCzeVF5F6Lwq0pp9Xfd",
+      "artifact_path": "/results/qwen-foundation-80cd3a4cde52",
+      "output": "artifacts/qwen-foundation-prompt-controls.json",
+      "status": "completed; text16/16, contexttext15/16withone128tokenlimit, image+contextallB; minimalimages mostlytruncated"
+    },
+    "history_replay": {
+      "app_id": "ap-TtQkw1oqy1c558D5Hx152m",
+      "data_path": "/data/cup-replay-6c78983a834a",
+      "output": "artifacts/cup-history-on-policy-supervisor-replay.json",
+      "status": "completed; 3 examples; structural and declared-causality audit passed"
+    },
+    "qwen_generation_budget": {
+      "output": "artifacts/qwen-foundation-prompt-controls-512.json",
+      "status": "completed",
+      "app_id": "ap-4sRUpGS11ZI4tGnpDuo1HH",
+      "artifact_path": "/results/qwen-foundation-66e0f2be9f95"
+    },
+    "history_worker_repair": {
+      "app_id": "ap-sIe2fycFEuyYqOq62tCJnP",
+      "output": "artifacts/cup-history-worker-only-100-recovery-pilot.json",
+      "status": "completed;0/6successes, validphysicalslips, rejected",
+      "artifact_path": "/results/cup-checkpoints-7a34eeef420f",
+      "audit": "passed2842checks"
+    },
+    "teacher_correction": {
+      "app_id": "ap-HYMAlRiUkxdhnZgwcb1qkA",
+      "artifact_path": "/results/cup-correction-7958bbdfaec0",
+      "output": "artifacts/cup-history-on-policy-teacher-correction-qualification.json",
+      "status": "completed; failed3regrasps at472totalsteps; no motor targets admitted"
+    },
+    "teacher_tight_grasp": {
+      "output": "artifacts/cup-history-on-policy-teacher-tight-grasp-qualification.json",
+      "status": "completed; failed3regrasps, same375actions/472totalsteps",
+      "app_id": "ap-AWtjUOWfEZzbCJGY4cdCDG",
+      "artifact_path": "/results/cup-correction-6e3a34c6b1a9"
+    },
+    "teacher_takeover_pose": {
+      "app_id": "ap-OfeRV8G5tj8RoK6F9QdDby",
+      "output": "artifacts/cup-history-on-policy-teacher-takeover-pose-qualification.json",
+      "status": "completed;3regraspfailures/472totalsteps, no records",
+      "artifact_path": "/results/cup-correction-b4165d794c10"
+    },
+    "policy_teacher": {
+      "app_id": "ap-efRzVULsOxHhz6PdCwNyzX",
+      "artifact_path": "/results/cup-policy-correction-cce99c3a2866",
+      "teacher_training_dir": "/results/shared-train-9526123244e6",
+      "output": "artifacts/cup-history-known-policy-correction-qualification.json",
+      "status": "completed; exactreplaygatepassed withdeferredinitialization, teacherfailed500totalsteps/51queries; no targets"
+    },
+    "teacher_state_diagnostic": {
+      "app_id": "ap-hzbf7Zj9R4xiek08EfZCL3",
+      "artifact_path": "/results/cup-correction-7b890d8adf13",
+      "output": "artifacts/cup-history-teacher-state-diagnostic.json",
+      "status": "completed; traceidentifiedlifthelperfalseat80stepstimeoutwithcupheldheuristictrue, thenretryopenedgripperanddroppedmug"
+    },
+    "teacher_held_evidence": {
+      "app_id": "ap-hC2Gr7Vbu3yGNkf3aOnx5y",
+      "artifact_path": "/results/cup-correction-320796645f48",
+      "output": "artifacts/cup-history-teacher-held-evidence-qualification.json",
+      "status": "completed; preservesheldmugafterlifthelperreturnsFalse; transportfailed362steps, no trainingtargets"
+    },
+    "teacher_object_feedback_v3": {
+      "output": "artifacts/cup-history-teacher-object-feedback-v3-qualification.json",
+      "status": "completed; stillfailscarryat362totalsteps, no targets; requestedheightaboveactualworkspace",
+      "app_id": "ap-bk8CGSUITzzRF7QostKZWO",
+      "artifact_path": "/results/cup-correction-a6410db8a77a"
+    },
+    "teacher_object_feedback_v4": {
+      "output": "artifacts/cup-history-teacher-object-feedback-v4-qualification.json",
+      "status": "completed; stillfails transport362steps, no data",
+      "app_id": "ap-OiyeNadQ2KyPKhyX9OxYph",
+      "artifact_path": "/results/cup-correction-d33b45a00235"
+    },
+    "teacher_position_only": {
+      "app_id": "ap-l3tfCDYPTE3npjdnfArRuV",
+      "output": "artifacts/cup-history-teacher-position-only-qualification.json",
+      "status": "completed;success254totalsteps/137teacheractions, all20terminalstatesBDD/open/contactfree",
+      "artifact_path": "/results/cup-correction-fe4e46e8062f"
+    },
+    "correction_records": {
+      "app_id": "ap-PdBa2MMMwaAboIsh0gJNZC",
+      "data_path": "/data/cup-correction-records-e57e81eecf08",
+      "output": "artifacts/cup-history-qualified-correction-records.json",
+      "status": "running; exactphysicsreplay+causalhistory8 capture gated onstrictsuccess"
+    },
+    "correction_repair_50": {
+      "output": "artifacts/cup-history-correction-repair-50-recovery-pilot.json",
+      "training_dir": "/results/shared-train-aa47b9c2bd49",
+      "status": "completed4/6; clean452,ambiguous453worker/452oracle, valid slipsfail500; audit2579pass",
+      "app_id": "ap-EUBa8Z0rzcXtJBxwsLZzO9",
+      "artifact_path": "/results/cup-checkpoints-0c884190bc8c"
+    },
+    "demo_repair_50": {
+      "output": "artifacts/cup-history-matched-demo-repair-50-recovery-pilot.json",
+      "training_dir": "/results/shared-train-e7ad243b612a",
+      "status": "completed4/6; clean202,ambiguous212worker/203oracle, valid slipsfail500; audit1589pass",
+      "app_id": "ap-ZyuvkxFUfjc49o4YRXTvxe",
+      "artifact_path": "/results/cup-checkpoints-aaa733e5f89c"
+    },
+    "foundation_4b_download": {
+      "output": "artifacts/qwen4b-foundation-download.json",
+      "status": "running; CPUdownload only, no neuralcompetence claim"
+    },
+    "foundation_4b_evaluation": {
+      "app_id": "ap-WlYNPZX0FkpS3oyMV8Ra58",
+      "artifact_path": "/results/qwen-foundation-cb596c3ce0e5",
+      "output": "artifacts/qwen4b-foundation-qualification.json",
+      "status": "completed physical8/16,textarith7/16last; sanity/requestordering controlsrequired"
+    },
+    "foundation_4b_prompt_controls": {
+      "output": "artifacts/qwen4b-foundation-prompt-controls.json",
+      "status": "failed beforefunctionlaunch dueDNS; notrerun; replaced bynarrowfreshcanonical/requestorder diagnostics"
+    },
+    "goal_message_pilot": {
+      "app_id": "ap-HSpEK9TrFcJD26gTlnz3AN",
+      "output": "artifacts/cup-history-fixed-worker-goal-message-pilot.json",
+      "training_dir": "/results/shared-train-aa47b9c2bd49",
+      "status": "completed;2/3each original/revised, sameGPUandinitialhashes, slipfailed; audits2117/2121passed",
+      "artifact_path": "/results/cup-goal-message-668479b6e484"
+    },
+    "qwen4b_answer_format": {
+      "output": "artifacts/qwen4b-answer-format-qualification.json",
+      "status": "completed originalAB7/16,directwords16/16,clarifiedABwithreason16/16,literalcopy16/16; answerformatbottleneck",
+      "app_id": "ap-nJnnX9uGYLenrqcvQQi4sp",
+      "artifact_path": "/results/qwen-answer-format-04b817cdff5a"
+    },
+    "qwen4b_explicit_labels": {
+      "output": "artifacts/qwen4b-answer-format-explicit-labels.json",
+      "status": "completed;explicitABdirectstill7/16,wordparityandreasonedAB16/16,copy16/16"
+    },
+    "goal_conditioned_worker": {
+      "output": "artifacts/cup-history-goal-conditioned-worker-goal-message-pilot.json",
+      "training_dir": "/results/shared-train-4be82280600c",
+      "status": "running9physicalepisodes, same loadedruntimeandGPU, original/regrasp/workerbaseline"
+    }
+  },
+  "on_policy_calibration_pilot_report": "artifacts/cup-on-policy-calibration-100-checkpoint-pilot.json",
+  "on_policy_calibration_pilot_audit": "artifacts/cup-on-policy-calibration-100-checkpoint-audit.json",
+  "known_good_current_runtime_report": "artifacts/cup-known-good-current-runtime-check.json",
+  "frozen_supervisor_probe": "/results/supervisor-probe-157d6e15abb5",
+  "frozen_supervisor_probe_report": "artifacts/cup-frozen-supervisor-probe.json",
+  "frozen_probe_reset2_report": "artifacts/cup-frozen-probe-reset2-checkpoint-pilot.json",
+  "frozen_probe_reset2_audit": "artifacts/cup-frozen-probe-reset2-checkpoint-audit.json",
+  "calibrated_inverse_baseline": "artifacts/calibrated-inverse-affine-baseline.json",
+  "low_lr_physical_report": "artifacts/cup-low-lr-100-worker-matrix.json",
+  "scripted_visual_report": "artifacts/cup-scripted-visual-reset2-pilot.json",
+  "history_records": "/data/cup-6b8251a20073/records.jsonl",
+  "history_collection_report": "artifacts/cup-actor-history-collection.json",
+  "four_arm_comparison": "artifacts/cup-four-arm-reset2-comparison.json",
+  "inverse_baseline": "artifacts/calibrated-inverse-consistent-pixel-baseline.json",
+  "history_unadapted_worker_report": "artifacts/cup-history-unadapted-worker-check.json",
+  "history_collection_audit": "artifacts/cup-actor-history-collection-audit.json",
+  "unified_current_observation_probe": "/results/supervisor-probe-1b3efed63e57",
+  "unified_current_observation_probe_report": "artifacts/cup-unified-current-observation-probe.json",
+  "inverse_baseline_cloud_checkpoint": "/results/calibrated-inverse-dfdfe78264de",
+  "history_runtime_profile_report": "artifacts/cup-actor-history-runtime-training.json",
+  "unified_current_observation_runtime_report": "artifacts/cup-five-mode-current-observation-runtime.json",
+  "unified_current_observation_audit_v1": "artifacts/cup-five-mode-current-observation-audit-v1.json",
+  "v4_calibration_metadata_repair": {
+    "status": "completed",
+    "report": "artifacts/rendered-frame-calibration-v4.json"
+  },
+  "transfer_intact_500_report": "artifacts/transfer-intact-500-competence-pilot.json",
+  "execution_state": "Durability/restart stage completed. Durable150 training and read-only fit audit completed; predefined fit gate FAILED. No new physical rollout or checkpoint promotion.",
+  "history_joint_checkpoint": "/results/shared-train-6cd3198aa226",
+  "history_joint_report": "artifacts/cup-history-joint-200-training.json",
+  "history_worker_matrix": "artifacts/cup-history-joint-200-worker-matrix.json",
+  "history_worker_matrix_cloud": "/results/cup-worker-matrix-58a0f5e34db4",
+  "frame_records_v4": "/data/rendered-frames-calibrated-e68697a9fcb9/records.jsonl",
+  "frame_calibration_v4_report": "artifacts/rendered-frame-calibration-v4.json",
+  "not_started_due_to_usage_limit": [],
+  "semantic_attention_report": "artifacts/semantic-attention-diagnostic.json",
+  "history_recovery_report": "artifacts/cup-history-worker-oracle-recovery-pilot.json",
+  "history_recovery_audit": "artifacts/cup-history-worker-oracle-recovery-audit.json",
+  "transfer_foundation_report": "artifacts/qwen-foundation-generated-parser-audit.json",
+  "history_on_policy_replay_report": "artifacts/cup-history-on-policy-supervisor-replay.json",
+  "history_on_policy_records": "/data/cup-replay-6c78983a834a/records.jsonl",
+  "history_on_policy_replay_audit": "artifacts/cup-history-on-policy-supervisor-replay-causal-audit.json",
+  "transfer_foundation_prompt_controls": "artifacts/qwen-foundation-prompt-controls-512.json",
+  "teacher_correction_qualification": "artifacts/cup-history-on-policy-teacher-correction-qualification.json",
+  "history_worker_only_repair_report": "artifacts/cup-history-worker-only-100-recovery-pilot.json",
+  "history_worker_only_repair_audit": "artifacts/cup-history-worker-only-100-recovery-audit.json",
+  "policy_teacher_replay_gate_failure": {
+    "app_id": "ap-2UVguH0zeAYNZup1a1aOg5",
+    "artifact_path": "/results/cup-policy-correction-4e7b033c8a59",
+    "teacher_training_dir": "/results/shared-train-9526123244e6",
+    "output": "artifacts/cup-history-known-policy-correction-qualification.json",
+    "status": "stopped beforeteacher: initialpropriohash mismatch; retry defersmodelinitialization until afterstrictreplaygate"
+  },
+  "policy_teacher_qualification": "artifacts/cup-history-known-policy-correction-qualification.json",
+  "fault_geometry_report": "artifacts/cup-history-fault-geometry.json",
+  "correction_dataset_builder": {
+    "status": "physicalreplayandbothdataaudits passed;17newcorrectionchunksand17anchorsineach34trainworkerarm",
+    "module": "sep/correction_records.py",
+    "design": "Nsharedanchors +Ncorrections versusNdisjointdemos;dev/testandotherrolespreserved",
+    "limitation": "Differentteachercontrollerlineage,notisolatedcausalreplay/RLgateevidence"
+  },
+  "qualified_correction_teacher": "artifacts/cup-history-teacher-position-only-qualification.json",
+  "correction_record_report": "artifacts/cup-history-qualified-correction-records.json",
+  "correction_record_audits": [
+    "artifacts/cup-history-correction-records-audit.json",
+    "artifacts/cup-history-matched-demo-records-audit.json"
+  ],
+  "correction_repair_protocol": "configs/correction_repair_pilot.json",
+  "transfer_foundation_4b_lock": "configs/transfer_foundation_4b.lock.json",
+  "transfer_foundation_4b_status": "Reasoned native words fix image-context arithmetic16/16, but physical directions remain unqualified with substantial512-token truncation and no real-image advantage. Frozen foundation diagnostic only.",
+  "repair_comparison_report": "artifacts/cup-history-repair-50-comparison.json",
+  "repair_comparison_qualification": "strictreportedGPUcheck rejectedNVIDIAA10versusA10G; descriptiveoutcomesonly, no recoveryimprovementin eitherarm",
+  "revision_goal_record_report": "artifacts/cup-history-revision-goal-records.json",
+  "revision_goal_record_path": "/data/cup-revision-goal-c049de7f6d8b",
+  "revision_goal_data_audits": [
+    "artifacts/cup-history-revision-correction-data-audit.json",
+    "artifacts/cup-history-revision-demo-data-audit.json"
+  ],
+  "goal_message_frozen_worker_summary": "artifacts/cup-history-fixed-worker-goal-message-summary.json",
+  "qwen4b_sanity": "artifacts/qwen4b-request-state-sanity.json",
+  "goal_message_frozen_worker_audits": [
+    "artifacts/cup-history-original-goal-same-worker-audit.json",
+    "artifacts/cup-history-revised-goal-same-worker-audit.json"
+  ],
+  "goal_conditioned_protocol": "configs/goal_conditioned_worker_pilot.json",
+  "qwen4b_answer_format_report": "artifacts/qwen4b-answer-format-qualification.json",
+  "qwen4b_explicit_label_report": "artifacts/qwen4b-answer-format-explicit-labels.json",
+  "current_development_jobs": {
+    "qwen4b_native_words": {
+      "app_id": "ap-Wpyhk2nFku4IJIOBSFbPpU",
+      "artifact_path": "/results/qwen-foundation-cd753d240973",
+      "output": "artifacts/qwen4b-native-word-qualification.json",
+      "status": "completed: text parity16/16; robot-base4/16, device8/16, image arithmetic8/16. Black-image physical and image arithmetic8/16; competence gate remains closed."
+    },
+    "worker_train_fit": {
+      "app_id": "ap-C5SVaAiUy0UMkoH03bNNTA",
+      "output": "artifacts/cup-history-goal-conditioned-worker-fit.json",
+      "status": "completed: correction MAE .11015, anchors .10487; first postfault97/105 upward teacher commands predicted downward and gripper agreement0/8 each; 34 training rows only; no efficacy claim.",
+      "artifact_path": "/results/worker-fit-e34685864f15"
+    },
+    "goal_conditioned_worker": {
+      "app_id": "ap-vcpJDFtHoM0hjjFAnkzSqo",
+      "artifact_path": "/results/cup-goal-message-12ff89c4c1e3",
+      "output": "artifacts/cup-history-goal-conditioned-worker-goal-message-pilot.json",
+      "status": "completed:6/9 overall, each variant clean/ambiguous pass and valid-slip fail; all three trace audits passed 6418 checks, same GPU/reset hashes/unchanged checkpoints"
+    },
+    "qwen4b_reasoned_native_words": {
+      "output": "artifacts/qwen4b-reasoned-native-word-qualification.json",
+      "status": "Cancelled 2026-12-01 23:36:19 UTC. Volume inspected: source archive only, no report. No result or efficacy inference.",
+      "app_id": "ap-ONX8b3JV7W4CrRrYUC2mgw",
+      "artifact_path": "/results/qwen-foundation-a84e3bc96def"
+    },
+    "qwen4b_reasoned_durable": {
+      "app_id": "ap-zTvSCMfyiAuAd9P23uFbaz",
+      "call_id": "fc-01M8TBGDSEAQKTR7G0PF87XVBD",
+      "artifact_path": "/results/qwen-foundation-81509a7be78b",
+      "output": "artifacts/qwen4b-reasoned-native-word-durable.json",
+      "status": "completed64/64 paired rows; image-context and text arithmetic16/16 each; base direction3/16 (coverage11/16, five truncated), device2/16 (coverage4/16, twelve truncated). No physical qualification."
+    },
+    "goal_conditioned_durable_fit": {
+      "output": "artifacts/cup-history-goal-conditioned-durable-150-fit.json",
+      "training_dir": "/results/shared-train-fdd9c5abfbdc",
+      "status": "Completed; correctionMAE .092189 exceeds .08; earliest postfault97 chunkMAE .292522 exceeds .15 and gripper agreement0/8 below7/8. Second chunk now passes declared MAE/gripper thresholds. Fit gate failed; no rollout.",
+      "app_id": "ap-DBSsRuml2Ea3041dYkRdhI",
+      "call_id": "fc-01M8TD8KV8Z696D4SRF3S4SY62",
+      "artifact_path": "/results/worker-fit-5ac9b6f1ff0c"
+    }
+  },
+  "worker_train_fit_report": "artifacts/cup-history-goal-conditioned-worker-fit.json",
+  "qwen4b_native_word_report": "artifacts/qwen4b-native-word-qualification.json",
+  "goal_conditioned_nine_case_comparison": "artifacts/cup-history-goal-conditioned-nine-case-comparison.json",
+  "durable_execution": {
+    "submission_smoke": "passed; independent fresh client retrieved call after launcher exited",
+    "cuda_resume_fixture": "artifacts/training-resume-cuda-smoke.json",
+    "training_checkpoint_interval": 25,
+    "progress": "Training saves optimizer, model/heads, RNG streams, sampler orders/cursors and baseline metrics. VLM saves complete real+black row pairs atomically.",
+    "poll_command": "python3 scripts/check_modal_job.py <submission.json>",
+    "vlm_recovery": "Verified on fresh Modal call: all64 saved paired rows reused, zero newly scored, groups exactly equal.",
+    "full_model_checkpoint": "All six saves25/50/75/100/125/150 published; finalstep150 COMPLETE and model/optimizer/RNG file set inspected remotely."
+  },
+  "qwen4b_readout_summary": "artifacts/qwen4b-readout-development-summary.json",
+  "vlm_saved_progress_recovery_audit": "artifacts/qwen4b-durable-recovery-audit.json",
+  "goal_conditioned_durable_fit_gate": "artifacts/cup-history-goal-conditioned-durable-150-fit-gate.json"
+}

@@ -1,0 +1,43 @@
+{
+  "status": "frozen_before_training",
+  "scope": "development motor repair only; not final architecture, generalization, causal collection, or RL evidence",
+  "initial_training_dir": "/results/shared-train-6cd3198aa226",
+  "records": {
+    "correction": "/data/cup-correction-records-e57e81eecf08/correction/records.jsonl",
+    "demonstration": "/data/cup-correction-records-e57e81eecf08/demonstration/records.jsonl"
+  },
+  "train_workers_per_arm": 34,
+  "shared_original_anchor_workers": 17,
+  "arm_specific_workers": 17,
+  "steps": 50,
+  "seed": 7,
+  "learning_rate": 1e-05,
+  "role_weights": {
+    "worker": 1,
+    "supervisor": 0,
+    "language_retention": 0
+  },
+  "optimizer": "fresh AdamW from identical saved weights/heads; not exact optimizer resume",
+  "training_gpu": "A100-40GB",
+  "evaluation_gpu": "A10",
+  "history_steps": 8,
+  "camera_model": "orbit_external_v2",
+  "physical_evaluation": {
+    "family": "train",
+    "reset_seed": 0,
+    "conditions": [
+      "clean",
+      "recoverable_slip",
+      "ambiguous"
+    ],
+    "modes": [
+      "worker_only",
+      "oracle_checkpoint"
+    ],
+    "physical_step_cap": 500,
+    "terminal_settle_steps": 20,
+    "required_consecutive_released_states": 5
+  },
+  "promotion_gate": "Require clean, valid slip recovery, and ambiguous successes; inspect held-out dev behavior before promoting. Loss alone is insufficient.",
+  "controls_limit": "Historical demonstration controller differs from newly qualified position-only correction controller; this does not isolate causal state collection. Training token counts and measured compute must be reported, not presumed exactly equal."
+}

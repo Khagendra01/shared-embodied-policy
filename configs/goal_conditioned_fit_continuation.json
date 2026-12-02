@@ -1,0 +1,41 @@
+{
+  "status": "frozen_before_training",
+  "scope": "Development underfit diagnostic; not architecture, transfer, or efficacy evidence",
+  "initial_training_dir": "/results/shared-train-4be82280600c",
+  "records_path": "/data/cup-revision-goal-c049de7f6d8b/correction/records.jsonl",
+  "steps": 150,
+  "prior_repair_steps": 50,
+  "seed": 7,
+  "learning_rate": 1e-05,
+  "role_weights": {
+    "worker": 1,
+    "supervisor": 0,
+    "language_retention": 0
+  },
+  "optimizer": "fresh optimizer from saved weights; not momentum-state continuation",
+  "training_gpu_request": "A100-40GB",
+  "unchanged": [
+    "training examples",
+    "instruction template",
+    "image history",
+    "action targets",
+    "normalization",
+    "loss weights",
+    "learning rate"
+  ],
+  "reason": "50-update model fails first two post-fault training chunks in vertical direction and every gripper command. Establish imitation fit before closed-loop hypotheses.",
+  "post_training_gate": {
+    "audit": "read-only worker-fit on the same 34 rows",
+    "correction_mae_max": 0.08,
+    "anchor_mae_max": 0.13,
+    "first_two_postfault_chunk_mae_max_each": 0.15,
+    "first_two_postfault_gripper_agreement_min_each": 0.875,
+    "if_fail": "Do not launch physical efficacy pilot; inspect fit failure.",
+    "if_pass": "Same loaded runtime and GPU original/revised oracle plus worker-only, three conditions, unchanged 500 cap/20 terminal rule."
+  },
+  "limits": [
+    "Train-state fit does not establish physical recovery.",
+    "All current layouts are development data.",
+    "Controller lineage differs from historical demonstrations."
+  ]
+}

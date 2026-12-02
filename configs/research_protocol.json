@@ -1,0 +1,39 @@
+{
+  "status": "development_protocol_before_final_evaluation",
+  "scope": "Guide milestones, with conditional latent and routing extensions",
+  "systems_primary_contrast": "tied_pair minus memory-equipped single_context task completion",
+  "systems_useful_effect_absolute": 0.1,
+  "systems_secondary_metrics": [
+    "missed_slips",
+    "false_interruptions",
+    "recovery_rate",
+    "completion_seconds",
+    "gpu_seconds",
+    "evidence_age_seconds"
+  ],
+  "transfer_primary_contrasts": [
+    "intact_actions minus matched_passive_video on heldout frame QA",
+    "relevant_frame_language minus matched_irrelevant_language on heldout displacement error"
+  ],
+  "transfer_qa_useful_effect_absolute": 0.05,
+  "placement_tolerance_m": 0.02,
+  "uncertainty": "Paired episode or scene-family clustered bootstrap; repeat training seeds; select final sample sizes after variance pilot",
+  "development_seeds": [
+    7
+  ],
+  "final_training_seeds": [
+    7,
+    17,
+    27
+  ],
+  "actor_ground_truth_access": false,
+  "calibration_required_in_all_transfer_arms": true,
+  "single_context_observation_history_matches_pair": true,
+  "compute_and_capacity_accounting_required": true,
+  "mechanism_claim_requires_heldout_interventions": true,
+  "latent_gate": "Only after private episode-specific message information is demonstrably useful",
+  "router_gate": "Only after dense control competence and measured latency",
+  "rl_gate": "Only after correction replay versus equal-size demonstration update leaves a measurable credit-assignment problem",
+  "implementation_status": "runtime_training_and_oracle_pilots_verified; controlled transfer and learned systems incomplete",
+  "development_data_notice": "Current test-named scene families are development pilot data; final claims require newly withheld scene families/reset seeds after model and hyperparameters are fixed."
+}

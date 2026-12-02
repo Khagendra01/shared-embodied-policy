@@ -1,0 +1,17 @@
+{
+  "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+  "license": "apache-2.0",
+  "gated": false,
+  "source": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct",
+  "purpose": "Transfer-track foundation qualification only; does not replace the verified robot-control checkpoint",
+  "dependencies": {
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "transformers": "4.57.3",
+    "accelerate": "1.11.0",
+    "huggingface-hub": "0.36.0",
+    "Pillow": "11.3.0",
+    "numpy": "2.2.6"
+  }
+}

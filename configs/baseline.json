@@ -1,0 +1,16 @@
+{
+  "model_checkpoint": "moojink/openvla-7b-oft-finetuned-libero-spatial",
+  "suite": "libero_spatial",
+  "seed": 7,
+  "pilot_resets_per_condition": 20,
+  "conditions": ["clean", "recoverable_slip", "ambiguous"],
+  "comparators": ["worker_only", "single_context", "tied_pair", "scripted_visual", "oracle"],
+  "action_frame": "robot_base",
+  "translation_units": "meters",
+  "rotation_units": "radians",
+  "checkpoint": "after_lift_before_transport",
+  "blocking_checkpoint_timeout_seconds": 10,
+  "primary_metric": "paired_task_success_difference",
+  "training_enabled": false,
+  "notes": "Pilot size is for variance estimation, not a powered final study. Environment intervention and learned policy integration are not implemented yet."
+}

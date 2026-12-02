@@ -1,0 +1,36 @@
+{
+  "status": "frozen_before_training",
+  "scope": "oracle-worker recovery capability with explicit high-level goal revisions; development only",
+  "initial_training_dir": "/results/shared-train-6cd3198aa226",
+  "records_path": "/data/cup-revision-goal-c049de7f6d8b/correction/records.jsonl",
+  "steps": 50,
+  "seed": 7,
+  "learning_rate": 1e-05,
+  "role_weights": {
+    "worker": 1,
+    "supervisor": 0,
+    "language_retention": 0
+  },
+  "training_gpu_request": "A100-40GB",
+  "revision_goal_mode": "regrasp_then_finish_v1",
+  "data_difference_from_flat_correction": "Only17arm-specificworkerinstructionstringschanged;17sharedanchorsandallactions/images/dev/test unchanged",
+  "evaluation_design": "same loaded runtime and same observed GPU for original_task versusregrasp_then_finish_v1 oracle variants; worker baseline within samecontainer",
+  "conditions": [
+    "clean",
+    "recoverable_slip",
+    "ambiguous"
+  ],
+  "family": "train",
+  "reset_seed": 0,
+  "camera_model": "orbit_external_v2",
+  "history_steps": 8,
+  "physical_step_cap": 500,
+  "terminal_settle_steps": 20,
+  "required_consecutive_released_states": 5,
+  "authority": "supervisor changes namedgoal/instruction only; neuralworkerproduces all motorcommands",
+  "limitations": [
+    "one training reset; no efficacy or generalization inference",
+    "teacher-controller lineage differs from historical demos; no pure correction-collection or RL claim",
+    "training instruction token lengths differ from flat pilot; report compute rather than assume equality"
+  ]
+}

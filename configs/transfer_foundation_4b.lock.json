@@ -1,0 +1,34 @@
+{
+  "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+  "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "license": "apache-2.0",
+  "gated": false,
+  "source": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct",
+  "source_urls": {
+    "model_card": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct",
+    "api_metadata": "https://huggingface.co/api/models/Qwen/Qwen3-VL-4B-Instruct",
+    "pinned_config": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/blob/ebb281ec70b05090aa6165b016eac8ec08e71b17/config.json",
+    "transformers_v4_57_3_docs": "https://huggingface.co/docs/transformers/v4.57.3/en/model_doc/qwen3_vl"
+  },
+  "model_config": {
+    "architectures": ["Qwen3VLForConditionalGeneration"],
+    "model_type": "qwen3_vl",
+    "parameter_count_bf16": 4437815808,
+    "text_hidden_size": 2560,
+    "text_layers": 36,
+    "vision_hidden_size": 1024,
+    "vision_layers": 24,
+    "vision_patch_size": 16,
+    "max_position_embeddings": 262144
+  },
+  "purpose": "Transfer-track foundation qualification only; does not replace the verified robot-control checkpoint",
+  "dependencies": {
+    "torch": "2.8.0",
+    "torchvision": "0.23.0",
+    "transformers": "4.57.3",
+    "accelerate": "1.11.0",
+    "huggingface-hub": "0.36.0",
+    "Pillow": "11.3.0",
+    "numpy": "2.2.6"
+  }
+}
